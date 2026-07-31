@@ -1,0 +1,14 @@
+C:\Users\54844900811\Desktop\AtividadePOO\bin\Debug\net10.0\AtividadePOO.exe
+C:\Users\54844900811\Desktop\AtividadePOO\bin\Debug\net10.0\AtividadePOO.deps.json
+C:\Users\54844900811\Desktop\AtividadePOO\bin\Debug\net10.0\AtividadePOO.runtimeconfig.json
+C:\Users\54844900811\Desktop\AtividadePOO\bin\Debug\net10.0\AtividadePOO.dll
+C:\Users\54844900811\Desktop\AtividadePOO\bin\Debug\net10.0\AtividadePOO.pdb
+C:\Users\54844900811\Desktop\AtividadePOO\obj\Debug\net10.0\AtividadePOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\54844900811\Desktop\AtividadePOO\obj\Debug\net10.0\AtividadePOO.AssemblyInfoInputs.cache
+C:\Users\54844900811\Desktop\AtividadePOO\obj\Debug\net10.0\AtividadePOO.AssemblyInfo.cs
+C:\Users\54844900811\Desktop\AtividadePOO\obj\Debug\net10.0\AtividadePOO.csproj.CoreCompileInputs.cache
+C:\Users\54844900811\Desktop\AtividadePOO\obj\Debug\net10.0\AtividadePOO.dll
+C:\Users\54844900811\Desktop\AtividadePOO\obj\Debug\net10.0\refint\AtividadePOO.dll
+C:\Users\54844900811\Desktop\AtividadePOO\obj\Debug\net10.0\AtividadePOO.pdb
+C:\Users\54844900811\Desktop\AtividadePOO\obj\Debug\net10.0\AtividadePOO.genruntimeconfig.cache
+C:\Users\54844900811\Desktop\AtividadePOO\obj\Debug\net10.0\ref\AtividadePOO.dll
